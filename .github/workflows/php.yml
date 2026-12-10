@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-24.04
 
     container:
-      image: php:8.3-cli-bullseye
+      image: php:8.3-cli-bookworm
 
     steps:
       - name: Checkout code
